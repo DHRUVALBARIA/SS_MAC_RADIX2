@@ -1,0 +1,21 @@
+# Ignore Vivado/Vitis generated directories
+*.html
+*.xml
+*.txt
+*.log
+*.jou
+*.dir/
+*.gen/
+*.runs/
+*.srcs/utils_1/
+*.ip_user_files/
+*.hw/
+*.sim/
+*.cache/
+.Xil/
+
+# Keep the project file and source code
+!*.xpr
+!*.vhd
+!*.vhdl
+!*.xdc
